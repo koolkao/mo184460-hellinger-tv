@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+title: "Hellinger distance ≤ total variation for truncated Gaussians (Lean-checked), and whenever the log-likelihood ratio has a log-concave density (proved on paper): an answer to MathOverflow 184460"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    affiliation: Stanford University
+type: software
+abstract: >-
+  Answer (yes) to MathOverflow 184460: for P = N(-mu,1) and Q = N(mu,1) truncated to [a,b], a < b, and every real
+  mu, d_H^2 <= d_H <= d_TV, strictly d_H < d_TV for mu != 0 (Theorem 1). Lean-checked (Lean 4 / Mathlib v4.36.0):
+  Theorem 1, also for half-lines and the real line, and the inequality of Theorem 3 in homogeneous form
+  ((int f cosh)(int f cosh - int f) <= (int f |sinh|)^2 for log-concave f with f cosh integrable and
+  int f sinh = 0). Proved on paper only: Theorem 2 (H^2 <= TV^2 for mutually absolutely continuous P != Q when the
+  law of log(dQ/dP) under P has a log-concave density; equality exactly for mirrored asymmetric Laplace laws of the
+  log-likelihood ratio; sharp at every TV) and the equality characterisations of Theorems 2 and 3. The comparison
+  lemma adapts Lemma 6 of Melbourne, Roysdon, Tang and Tkocz (2026). Written by Claude Code agents directed by the
+  author, who is responsible for the work.
+version: 1.0.0
+date-released: 2026-11-27
+license: Apache-2.0
+repository-code: "https://github.com/koolkao/mo184460-hellinger-tv"
+keywords: [Hellinger distance, total variation, truncated Gaussian, log-concave, likelihood ratio, f-divergence inequalities, Lean 4, MathOverflow]
+references:
+  - type: generic
+    title: "Total variation and Hellinger distance inequality between truncated Gaussians (MathOverflow question 184460)"
+    authors: [{name: Alexander}]
+    url: "https://mathoverflow.net/questions/184460"
+  - type: article
+    title: "From simplex slicing to sharp reverse Hölder inequalities"
+    authors:
+      - {family-names: Melbourne, given-names: James}
+      - {family-names: Roysdon, given-names: Michael}
+      - {family-names: Tang, given-names: Colin}
+      - {family-names: Tkocz, given-names: Tomasz}
+    journal: "Journal of the London Mathematical Society"
+    volume: 113
+    issue: 3
+    year: 2026
+    doi: 10.1112/jlms.70461
+  - type: article
+    title: "On pairs of f-divergences and their joint range"
+    authors: [{family-names: Harremoës, given-names: Peter}, {family-names: Vajda, given-names: Igor}]
+    journal: "IEEE Transactions on Information Theory"
+    volume: 57
+    issue: 6
+    year: 2011
+    doi: 10.1109/TIT.2011.2137353

@@ -1,0 +1,40 @@
+{
+  "title": "Hellinger distance ≤ total variation for truncated Gaussians (Lean-checked), and whenever the log-likelihood ratio has a log-concave density (proved on paper): an answer to MathOverflow 184460",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "affiliation": "Stanford University"
+    }
+  ],
+  "description": "MathOverflow 184460 asks whether, for P = N(-mu,1) and Q = N(mu,1) truncated to an interval [a,b], the Hellinger distance is at most the total variation distance (d_H^2 = (1/2)||sqrt P - sqrt Q||_2^2, d_TV = (1/2)||P - Q||_1). The answer is yes (Theorem 1): for every real mu and every a < b, d_H^2 <= d_H <= d_TV, with d_H < d_TV for mu != 0. Machine-checked in Lean 4 / Mathlib (Lean v4.36.0; axioms propext, Classical.choice and Quot.sound only): the full chain d_H^2 <= d_H <= d_TV and the strict d_H < d_TV for closed intervals [a,b], a < b, in an independent restatement of the question with explicit truncated densities; and the same for truncation to any interval of positive length, including half-lines and the real line. Proved on paper only (Theorem 2): if P and Q are mutually absolutely continuous, P != Q, and the law of L = log(dQ/dP) under P has a log-concave Lebesgue density, then H^2 <= TV^2. Equality holds exactly when the law of L under P has density proportional to e^{kappa y} (y < 0), e^{-(kappa+1) y} (y > 0) for some kappa > 0 (then TV = 1/(2 kappa + 1)), so the bound is sharp at every TV in (0,1). Theorem 2 is equivalent to Theorem 3: if S has a log-concave density, E e^{|S|} < infinity and E sinh S = 0, then (E|sinh S|)^2 >= E cosh S (E cosh S - 1), equivalently E e^{|S|} E e^{-|S|} <= E cosh S. Its inequality is machine-checked in the homogeneous sinh/cosh form ((int f cosh)(int f cosh - int f) <= (int f |sinh|)^2 for log-concave f with f cosh integrable and int f sinh = 0); the equivalence of the forms and the equality characterisation (symmetric Laplace laws) are proved on paper only. The proof of Theorem 3 adapts the comparison lemma (Lemma 6) of Melbourne, Roysdon, Tang and Tkocz (J. London Math. Soc. 113(3), 2026), and its small-scale limit E S^2 <= 2 (E|S|)^2 for centred log-concave S is their Theorem 1 at p = 1. Theorems 1-3 are new as far as we have searched; the untruncated case of Theorem 1 reduces to an elementary inequality that may be folklore, and the search and its limits are listed in NOTE.md. The text and code were written by Claude Code agents directed by the author, who is responsible for the work.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Hellinger distance",
+    "total variation",
+    "truncated Gaussian",
+    "log-concave",
+    "likelihood ratio",
+    "f-divergence inequalities",
+    "Lean 4",
+    "MathOverflow"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/184460",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1112/jlms.70461",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.2011.2137353",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

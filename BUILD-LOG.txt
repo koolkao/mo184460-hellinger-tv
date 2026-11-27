@@ -1,0 +1,34 @@
+Build log: Lean v4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, clean build of this package's two modules (.lake/build removed first; Mathlib already compiled), 2026-11-27T17:30Z.
+Unedited lake output. The two warning lines (and the ⚠ marks) are Lake's notice that Mathlib supports the new
+module system and that MO184460.lean does not start with `module`; they are not proof warnings.
+
+$ lake build
+⚠ [18250/18255] Built MO184460 (42s)
+warning: MO184460.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: MO184460.lean:1651:0: 'MO184460.mo184460' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO184460.lean:1652:0: 'MO184460.mo184460_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO184460.lean:1653:0: 'MO184460.mo184460_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO184460.lean:1654:0: 'MO184460.mo184460_Icc_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO184460.lean:1655:0: 'MO184460.thm3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MO184460.lean:1656:0: 'MO184460.thm3_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18255] Ran MO184460:irArts
+warning: MO184460.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18253/18255] Built Check (6.7s)
+info: Check.lean:152:0: 'MO184460Check.truncGauss_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:153:0: 'MO184460Check.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:154:0: 'MO184460Check.answer_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:155:0: 'MO184460Check.integrands_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:156:0: 'MO184460Check.chain_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:157:0: 'MO184460.mo184460' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:158:0: 'MO184460.mo184460_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:159:0: 'MO184460.thm3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:160:0: 'MO184460.thm3_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18255 jobs).
+
+$ grep -nwE "sorry|admit|axiom|native_decide|implemented_by|extern|unsafe|partial|opaque|csimp" MO184460.lean Check.lean
+(no matches)
+
+$ wc -l MO184460.lean Check.lean
+    1656 MO184460.lean
+     160 Check.lean
+    1816 total

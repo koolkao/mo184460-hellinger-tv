@@ -1,0 +1,4 @@
+183 flip True pieces 1 piece through 0: rel. differences (slope - alpha_-), (f(0) - c_-), (right end - T*): -2.52e-38 -2.49e-38 2.5e-38
+755 flip True pieces 1 piece through 0: rel. differences (slope - alpha_-), (f(0) - c_-), (right end - T*): 1.22e-38 1.22e-38 -1.22e-38
+2444 flip True pieces 2 piece through 0: rel. differences (slope - alpha_-), (f(0) - c_-), (right end - T*): -5.58e-39 -5.58e-39 5.56e-39
+2913 flip False pieces 1 piece through 0: rel. differences (slope - alpha_-), (f(0) - c_-), (right end - T*): -1.01e-36 -1.01e-36 1.01e-36
