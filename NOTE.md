@@ -1,6 +1,6 @@
 # Hellinger distance is at most total variation when the log-likelihood ratio has a log-concave density (MathOverflow 184460)
 
-Ming-Chih Kao (Stanford University), 27 November 2026. Written by Claude Code agents (Anthropic) directed by the
+Ming-Chih Kao, 27 November 2026. Written by Claude Code agents (Anthropic) directed by the
 author, who reviewed it and is responsible for it.
 
 ## The question

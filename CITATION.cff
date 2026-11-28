@@ -4,7 +4,7 @@ title: "Hellinger distance ≤ total variation for truncated Gaussians (Lean-che
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: software
 abstract: >-
   Answer (yes) to MathOverflow 184460: for P = N(-mu,1) and Q = N(mu,1) truncated to [a,b], a < b, and every real

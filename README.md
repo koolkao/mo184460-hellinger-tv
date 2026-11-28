@@ -124,7 +124,7 @@ characterisations of Theorems 2 and 3.
 
 ## 6. Authorship, AI disclosure, license
 
-- Ming-Chih Kao (Stanford University, GitHub @koolkao).
+- Ming-Chih Kao (GitHub @koolkao).
 - The proofs, the Lean code and this text were written by Claude Code agents (Anthropic) directed by the owner.
 - Independent automated reviews checked the mathematics (Fable, Gemini 4 Neon, Astra 6.2), the Lean statements
   (Fable) and the package before publication (Astra 6.2 and Gemini 4 Neon, separately).
